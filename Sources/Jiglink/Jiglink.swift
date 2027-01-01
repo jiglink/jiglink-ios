@@ -13,7 +13,7 @@ import Foundation
 @MainActor
 public final class Jiglink {
   public nonisolated static let name = "ios"
-  public nonisolated static let version = "0.1.0"
+  public nonisolated static let version = "0.1.1"
   public static let shared = Jiglink()
 
   public struct Options: Sendable {
